@@ -1,3 +1,11 @@
+# Drafts and working files
 drafts/
 *.docx
-~$*.docx
+*.tmp
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
